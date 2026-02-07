@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Collaborative Document Editor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <h1>CODTECH</h1>
+    <p>Internship Task - 3</p>
+</header>
+
+<div class="container">
+    <aside class="sidebar">
+        <h2>Active Users</h2>
+        <ul>
+            <li>👤 User 1</li>
+            <li>👤 User 2</li>
+            <li>👤 You</li>
+        </ul>
+        <button class="btn" onclick="shareDoc()">Share Document</button>
+        <button class="btn" onclick="saveDoc()">Save</button>
+        <p id="status"></p>
+    </aside>
+
+    <main class="editor">
+        <input type="text" id="title" placeholder="Document Title" class="doc-title">
+        <textarea id="content" placeholder="Start typing your document here..."></textarea>
+    </main>
+</div>
+
+<footer class="footer">
+    <p>© 2026 CODTECH Internship | Completion Certificate on End Date</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
